@@ -78,7 +78,7 @@ export default function Home() {
       {/* ── Hero ── */}
       <section className='relative h-screen min-h-[600px] overflow-hidden flex items-center'>
         <div
-          className='absolute inset-0 bg-cover bg-center transition-all duration-1000'
+          className='absolute inset-0 bg-cover bg-center animate-hero-zoom'
           style={{ backgroundImage: `url(${heroImage})` }}
         />
         <div className='absolute inset-0 bg-gradient-to-b from-charcoal/60 via-charcoal/50 to-charcoal/70' />

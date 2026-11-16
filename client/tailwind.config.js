@@ -29,6 +29,7 @@ export default {
         'fade-up': 'fadeUp 0.7s cubic-bezier(0.16,1,0.3,1) forwards',
         shimmer: 'shimmer 1.5s infinite',
         'scroll-down': 'scrollDown 1.5s ease-in-out infinite',
+        'hero-zoom': 'heroZoom 16s ease-in-out infinite alternate',
       },
       keyframes: {
         fadeUp: {
@@ -42,6 +43,10 @@ export default {
         scrollDown: {
           '0%, 100%': { transform: 'translateY(0)', opacity: '1' },
           '50%': { transform: 'translateY(6px)', opacity: '0.4' },
+        },
+        heroZoom: {
+          '0%':   { transform: 'scale(1)' },
+          '100%': { transform: 'scale(1.12)' },
         },
       },
     },
