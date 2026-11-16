@@ -1,5 +1,14 @@
 import { useState } from 'react';
 
+const DEFAULT_AVATARS = [
+  'cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture',
+  'gravatar.com/avatar',
+  'lh3.googleusercontent.com/a/default',
+];
+
+const isDefaultAvatar = (url) =>
+  !url || DEFAULT_AVATARS.some((pattern) => url.includes(pattern));
+
 const getInitials = (name = '') =>
   name
     .trim()
@@ -20,7 +29,7 @@ export default function Avatar({ src, name = '', size = 'md', className = '' }) 
 
   const base = `${sizes[size] ?? sizes.md} rounded-full shrink-0 object-cover ${className}`;
 
-  if (src && !failed) {
+  if (src && !failed && !isDefaultAvatar(src)) {
     return (
       <img
         src={src}
