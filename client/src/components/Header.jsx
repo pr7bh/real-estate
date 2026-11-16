@@ -1,4 +1,5 @@
 import { FaSearch, FaTimes } from 'react-icons/fa';
+import Avatar from './ui/Avatar';
 import { HiMenuAlt3 } from 'react-icons/hi';
 import { MdDarkMode, MdLightMode } from 'react-icons/md';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
@@ -99,10 +100,11 @@ export default function Header() {
 
             {currentUser ? (
               <Link to='/profile' className='ml-1'>
-                <img
+                <Avatar
                   src={currentUser.avatar}
-                  alt='Profile'
-                  className='w-8 h-8 rounded-full object-cover ring-2 ring-gold/40 hover:ring-gold transition-all duration-200'
+                  name={currentUser.username}
+                  size='sm'
+                  className='ring-2 ring-gold/40 hover:ring-gold transition-all duration-200'
                 />
               </Link>
             ) : (
@@ -189,7 +191,7 @@ export default function Header() {
             <div className='pt-4 border-t border-estate-border dark:border-estate-dark-border flex flex-col gap-3 mt-auto'>
               {currentUser ? (
                 <Link to='/profile' className='flex items-center gap-3'>
-                  <img src={currentUser.avatar} alt='Profile' className='w-9 h-9 rounded-full object-cover ring-2 ring-gold/30' />
+                  <Avatar src={currentUser.avatar} name={currentUser.username} size='md' className='ring-2 ring-gold/30' />
                   <span className='font-medium text-charcoal dark:text-ivory'>{currentUser.username}</span>
                 </Link>
               ) : (

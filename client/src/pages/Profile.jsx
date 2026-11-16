@@ -9,6 +9,7 @@ import {
 } from '../redux/user/userSlice';
 import { Link } from 'react-router-dom';
 import { FaCamera, FaPlus, FaEdit, FaTrash, FaSignOutAlt, FaUserAlt } from 'react-icons/fa';
+import Avatar from '../components/ui/Avatar';
 import { MdLocationOn } from 'react-icons/md';
 import { FaBed, FaBath } from 'react-icons/fa';
 
@@ -119,10 +120,11 @@ export default function Profile() {
       <div className='bg-charcoal py-12 px-6'>
         <div className='max-w-5xl mx-auto flex items-center gap-5'>
           <div className='relative shrink-0'>
-            <img
+            <Avatar
               src={formData.avatar || currentUser.avatar}
-              alt='Profile'
-              className='w-16 h-16 rounded-full object-cover ring-2 ring-gold/40'
+              name={currentUser.username}
+              size='lg'
+              className='ring-2 ring-gold/40'
             />
             <button
               onClick={() => fileRef.current.click()}
