@@ -8,7 +8,7 @@ const VALUES = [
 ];
 
 const TEAM = [
-  { name: 'Prabhjot Singh', role: 'Founder & Principal Broker', img: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&auto=format&fit=crop' },
+  { name: 'Prabhjot Singh', role: 'Founder & Principal Broker', img: '/prabhjot.jpg' },
   { name: 'Aisha Kapoor', role: 'Head of Acquisitions', img: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&auto=format&fit=crop' },
   { name: 'Marcus Chen', role: 'Senior Property Advisor', img: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&auto=format&fit=crop' },
 ];
