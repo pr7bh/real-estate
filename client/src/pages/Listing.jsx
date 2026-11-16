@@ -70,9 +70,25 @@ export default function Listing() {
   return (
     <main className='min-h-screen bg-ivory dark:bg-estate-dark-bg'>
       {/* Gallery */}
-      <div className='relative pt-16'>
+      <div className='relative pt-16 group/gallery'>
+        {/* custom nav */}
+        <button
+          id='listing-prev'
+          className='absolute left-4 top-1/2 -translate-y-1/2 z-10 w-11 h-11 flex items-center justify-center bg-charcoal/70 backdrop-blur-sm border border-gold/40 text-gold hover:bg-gold hover:text-white hover:border-gold transition-all duration-200 opacity-0 group-hover/gallery:opacity-100'
+          aria-label='Previous'
+        >
+          <svg width='14' height='14' viewBox='0 0 14 14' fill='none'><path d='M9 2L4 7L9 12' stroke='currentColor' strokeWidth='1.8' strokeLinecap='round' strokeLinejoin='round'/></svg>
+        </button>
+        <button
+          id='listing-next'
+          className='absolute right-4 top-1/2 -translate-y-1/2 z-10 w-11 h-11 flex items-center justify-center bg-charcoal/70 backdrop-blur-sm border border-gold/40 text-gold hover:bg-gold hover:text-white hover:border-gold transition-all duration-200 opacity-0 group-hover/gallery:opacity-100'
+          aria-label='Next'
+        >
+          <svg width='14' height='14' viewBox='0 0 14 14' fill='none'><path d='M5 2L10 7L5 12' stroke='currentColor' strokeWidth='1.8' strokeLinecap='round' strokeLinejoin='round'/></svg>
+        </button>
+
         <Swiper
-          navigation
+          navigation={{ prevEl: '#listing-prev', nextEl: '#listing-next' }}
           thumbs={{ swiper: thumbsSwiper && !thumbsSwiper.destroyed ? thumbsSwiper : null }}
           className='h-[55vh] min-h-[380px]'
         >

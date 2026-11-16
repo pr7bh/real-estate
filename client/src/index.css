@@ -22,29 +22,9 @@
   ::-webkit-scrollbar-track { background: transparent; }
   ::-webkit-scrollbar-thumb { background: #B8964E; border-radius: 3px; }
 
-  /* ── Swiper navigation buttons ── */
+  /* hide Swiper's default nav arrows (custom buttons used instead) */
   .swiper-button-next,
-  .swiper-button-prev {
-    width: 44px !important;
-    height: 44px !important;
-    background: rgba(28, 28, 30, 0.75) !important;
-    backdrop-filter: blur(8px) !important;
-    border: 1px solid rgba(184, 150, 78, 0.4) !important;
-    color: #D4AF6B !important;
-    transition: background 0.25s, border-color 0.25s, transform 0.2s !important;
-  }
-  .swiper-button-next:hover,
-  .swiper-button-prev:hover {
-    background: rgba(184, 150, 78, 0.9) !important;
-    border-color: #B8964E !important;
-    color: #fff !important;
-    transform: scale(1.07) !important;
-  }
-  .swiper-button-next::after,
-  .swiper-button-prev::after {
-    font-size: 14px !important;
-    font-weight: 700 !important;
-  }
+  .swiper-button-prev { display: none !important; }
 
   /* ── Swiper pagination dots ── */
   .swiper-pagination-bullet {

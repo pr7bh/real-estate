@@ -161,9 +161,25 @@ export default function Home() {
 
       {/* ── Swiper hero carousel ── */}
       {offerListings.length > 0 && (
-        <div className='w-full h-[420px] relative'>
+        <div className='w-full h-[420px] relative group/carousel'>
+          {/* custom nav buttons */}
+          <button
+            id='home-prev'
+            className='absolute left-4 top-1/2 -translate-y-1/2 z-10 w-11 h-11 flex items-center justify-center bg-charcoal/70 backdrop-blur-sm border border-gold/40 text-gold hover:bg-gold hover:text-white hover:border-gold transition-all duration-200 opacity-0 group-hover/carousel:opacity-100'
+            aria-label='Previous'
+          >
+            <svg width='14' height='14' viewBox='0 0 14 14' fill='none'><path d='M9 2L4 7L9 12' stroke='currentColor' strokeWidth='1.8' strokeLinecap='round' strokeLinejoin='round'/></svg>
+          </button>
+          <button
+            id='home-next'
+            className='absolute right-4 top-1/2 -translate-y-1/2 z-10 w-11 h-11 flex items-center justify-center bg-charcoal/70 backdrop-blur-sm border border-gold/40 text-gold hover:bg-gold hover:text-white hover:border-gold transition-all duration-200 opacity-0 group-hover/carousel:opacity-100'
+            aria-label='Next'
+          >
+            <svg width='14' height='14' viewBox='0 0 14 14' fill='none'><path d='M5 2L10 7L5 12' stroke='currentColor' strokeWidth='1.8' strokeLinecap='round' strokeLinejoin='round'/></svg>
+          </button>
+
           <Swiper
-            navigation
+            navigation={{ prevEl: '#home-prev', nextEl: '#home-next' }}
             autoplay={{ delay: 4000, disableOnInteraction: false }}
             loop={offerListings.length > 1}
             className='h-full'
