@@ -4,7 +4,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://your-app.onrender.com/api/:path*"
+      "destination": "https://real-estate-api-9qa9.onrender.com/api/:path*"
     },
     {
       "source": "/(.*)",
